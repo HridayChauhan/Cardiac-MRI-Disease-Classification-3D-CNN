@@ -1,0 +1,11 @@
+data/
+models/
+reports/
+*.nii*
+*.npz
+*.pt
+*.pth
+__pycache__/
+.venv/
+.idea/
+.env

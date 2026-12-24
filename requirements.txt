@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+nibabel>=5
+torch>=2.1
+scikit-learn
+matplotlib>=3.7
